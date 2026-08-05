@@ -77,12 +77,8 @@ This one is genuinely easy to get live for a resume link:
 
 Total cost: **$0** on free tiers (Render free web service + free Postgres, Vercel free hobby tier). This is the one to actually put a **live demo link** for on your resume/LinkedIn — it's visual, interactive, and recruiters can try it themselves in 10 seconds via the join code.
 
-## What to highlight to recruiters
 
-- Real-time bidirectional communication (WebSocket/STOMP), not just REST
-- Abuse-resistant design without requiring auth (idempotency via fingerprint + DB constraint)
-- Full separation between frontend and backend, each independently deployable
-- Live, working, publicly link-able demo — not just source code
+
 
 ## License
 
